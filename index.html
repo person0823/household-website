@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>戶政業務常用網站</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .header img {
+      width: 88px;
+      height: 88px;
+    }
+
+
+
+
+    h2 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      padding: 12px;
+      border-radius: 12px;
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+      background-color: #fefefe;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+      background-color: #f0f9ff;
+    }
+
+    .card img {
+      width: 200px;
+      height: auto;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+       color: #777777;
+    }
+
+    /* 淡淡背景色（每個卡片不同） */
+    .card:nth-child(1n) { background-color: #fef6f6; }
+    .card:nth-child(2n) { background-color: #E5FFE5; }
+    .card:nth-child(3n) { background-color: #EBF7FF; }
+    .card:nth-child(4n) { background-color: #FCF4E4; }
+    .card:nth-child(5n) { background-color: #FFFFD9; }
+    .card:nth-child(6n) { background-color: #F2F2F2; }
+
+    /* 響應式設計 */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  
+.footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777777;
+  margin-top: 10px;
+  padding: 10px 0;
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+  <div class="header">
+    <a href="https://www.htaiping.taichung.gov.tw/" target="_blank">
+    <img src="Photo/LOGO.png" alt="所徽" /></a>
+    <h2>臺中市太平區戶政事務所<br>業務常用網站</h2>
+  </div>
+
+
+
+
+  <div class="container">
+
+    <div class="card">
+      <a href="https://eip.taichung.gov.tw/certificateIndex.do" target="_blank">
+        <img src="Photo/image004.png" alt="臺中市政府e化公務入口網">
+       <p>臺中市政府e化公務入口網</p>
+    </a>
+     </div>
+
+    <div class="card">
+      <a href="https://centerplm.taichung.gov.tw/WebITR/" target="_blank">
+        <img src="Photo/image006.png" alt="WebITR">
+      <p>WebITR 差勤系統<br>【可由市府e化入口網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://odis.taichung.gov.tw/" target="_blank">
+        <img src="Photo/image009.png" alt="公文整合系統">
+      <p>臺中市政府<br>公文整合資訊系統<br>【可由市府e化入口網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://mail2000.taichung.gov.tw/" target="_blank">
+        <img src="Photo/image008.svg" alt="電子郵件系統">
+      <p>臺中市電子郵件系統<br>【可由市府e化入口網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://ecpa.dgpa.gov.tw" target="_blank">
+        <img src="Photo/image001.png" alt="人事服務網">
+      <p>行政院人事行政總處<br>eCPA人事服務網</p>
+      </a>
+      
+    </div>
+
+    <div class="card">
+      <a href="https://gov.tw/uTH" target="_blank">
+        <img src="Photo/image002.png" alt="MyData">
+      <p>MyData個人資料服務網<br>【可由eCPA人事服務網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://ecpa.dgpa.gov.tw/webform/clogin.aspx?returnUrl=https://elearn.hrd.gov.tw/sso_verify.php&Naminglogo=https://ecpa.dgpa.gov.tw/webform/logo-hrd.png&showecpa=Y" target="_blank">
+        <img src="Photo/image003.png" alt="e等公務園">
+      <p>e等公務園+學習平臺<br>【可由eCPA人事服務網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://lifelonglearn.dgpa.gov.tw/" target="_blank">
+        <img src="Photo/image005.png" alt="終身學習網">
+      <p>終身學習入口網<br>【公務人員皆從eCPA進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://ecpa.dgpa.gov.tw/webform/clogin.aspx?returnUrl=https://inquiry.nccc.com.tw/NASApp/NTC/html/sso_verify_off.jsp&Naminglogo=https://ecpa.dgpa.gov.tw/webform/logo-TWIWAN-agencies.svg&showecpa=Y" target="_blank">
+        <img src="Photo/image007.svg" alt="國民旅遊卡">
+      <p>國民旅遊卡檢核系統<br>【可由eCPA人事服務網進入】</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://moica.nat.gov.tw/index.html" target="_blank">
+        <img src="Photo/image010.png" alt="憑證管理中心">
+      <p>內政部憑證管理中心</p>
+    </a>
+      </div>
+
+    <div class="card">
+      <a href="https://law.moj.gov.tw/" target="_blank">
+        <img src="Photo/image014.png" alt="全國法規資料庫">
+      <p>法務部全國法規資料庫</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="https://check.moda.gov.tw/" target="_blank" rel="noopener noreferrer">
+        <img src="Photo/image015.png" alt="數位發展部個資影響查詢系統">
+        <p>數位發展部<br>個資影響查詢系統</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="https://www.google.com/" target="_blank">
+        <img src="Photo/googlelogo.png" alt="Google">
+      <p>Google 搜尋</p>
+      </a>
+
+      <form action="https://www.google.com/search" method="get" target="_blank" style="margin-top: 10px;">
+        <input type="text" name="q" placeholder="輸入搜尋關鍵字" style="padding: 5px; width: 160px; border-radius: 4px; border: 1px solid #ccc;">
+        <input type="submit" value="搜尋" style="padding: 5px 10px; border-radius: 4px; border: none; background-color: #4285F4; color: white; cursor: pointer;">
+      </form>
+    </div>
+
+
+</div>
+<footer class="footer">
+  網頁設計：
+  <img src="Photo/dog.png" alt="ChatGPT" style="vertical-align: middle;">
+  ㄚ修、
+  <a href="https://chatgpt.com/" target="_blank">
+    <img src="Photo/ChatGPT-Logo.png" alt="ChatGPT" style="vertical-align: middle;"> ChatGPT
+  </a>
+ 　 ｜　<span id="visitorCount"></span>
+</footer>
+
+
+<script>
+  // 總人次
+  let totalCount = localStorage.getItem('totalVisitorCount');
+  totalCount = totalCount ? parseInt(totalCount) : 0;
+  totalCount += 1;
+  localStorage.setItem('totalVisitorCount', totalCount);
+
+  // 今日人次
+  const today = new Date().toISOString().slice(0, 10); // 取得 YYYY-MM-DD
+  let todayData = JSON.parse(localStorage.getItem('todayVisitor')) || {};
+
+  if (todayData.date !== today) {
+    todayData = { date: today, count: 1 };
+  } else {
+    todayData.count += 1;
+  }
+
+  localStorage.setItem('todayVisitor', JSON.stringify(todayData));
+
+  // 顯示統計
+  document.getElementById('visitorCount').innerText = `今日人次：${todayData.count} 　/　總人次：${totalCount}`;
+</script>
+
+
+</body>
+</html>
